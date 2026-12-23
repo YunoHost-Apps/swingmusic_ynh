@@ -7,7 +7,7 @@ name = "Swing Music"
 description.en = "Beautiful music player for your local audio files"
 description.fr = "Magnifique lecteur de musique pour vos fichiers audios locaux"
 
-version = "3.0.0~ynh1"
+version = "3.1.0~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -41,11 +41,11 @@ ram.runtime = "100M"
 [resources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/swingmx/swingmusic/releases/download/v3.0.0/swingmusic_linux_x86_64"
-    amd64.sha256 = "86f0e3a4bd103bd9cd96d3a97261fd22060c61d90bea80afa6cae8157defbe03"
+    amd64.url = "https://github.com/swingmx/swingmusic/releases/download/v3.1.0/swingmusic_linux_x86_64"
+    amd64.sha256 = "95c8951d8a7767803e024d4e82af7c74b6022b071671450e27bba56f3a1fd96b"
 
-    arm64.url = "https://github.com/swingmx/swingmusic/releases/download/v3.0.0/swingmusic_linux_aarch64"
-    arm64.sha256 = "b8dadec2304b2f7c68a813725b7a6496066d420fd4b9f9bcca3d5148551d1c27"
+    arm64.url = "https://github.com/swingmx/swingmusic/releases/download/v3.1.0/swingmusic_linux_aarch64"
+    arm64.sha256 = "65e020c2572442705d1f4bf6244d8b9a45bfd92e1fc8a50f0908f469e4ed3b9e"
 
     extract = false
     rename = "swingmusic"
